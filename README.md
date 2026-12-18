@@ -1,107 +1,53 @@
-# Karma Dog Training Operations Efficiency Dashboard
+# Karma Dog Training | Workforce Planning & Operations Analytics
 
-## Project Overview
+[**Explore the interactive Tableau dashboard**](https://public.tableau.com/app/profile/rebecca.scharf/viz/KarmaDogTrainingWorkforcePlanningOperationsAnalytics/KarmaWorkforceplanning) · [SQL validation](workforce/validate.sql) · [Synthetic data](workforce/bookings.csv)
 
-This project analyzes operational efficiency for a dog training business using SQL and Tableau to evaluate trainer workload, cancellation trends, service demand, revenue concentration, and training quality outcomes.
+**Where should a scheduler investigate cancellations first?** Across 2,500 bookings, the trainer with the highest cancellation rate had 10 cancellations. The trainer with the largest number had 69. The choice of metric changes where a manager starts looking.
 
-The goal was to identify operational bottlenecks, reduce trainer dependency, improve scheduling efficiency, and uncover revenue optimization opportunities.
+This portfolio case uses synthetic data for January 29, 2024 through June 30, 2026. All trainer codes and business figures are simulated. No employer or client records are represented.
 
----
+![Workforce dashboard showing 2,500 bookings, 388 cancellations, quarterly demand, service volume and the hire-date check](workforce/overview.jpg)
 
-## Business Problem
+## What the scheduler can do
 
-As service volume scales, leadership needs visibility into trainer performance, client retention patterns, and operational inefficiencies.
+| Finding | Next decision |
+|---|---|
+| T001 had 69 cancellations across 489 bookings (14.11%). T012 had 10 across 47 (21.28%). | Start with T001 to investigate the largest volume of canceled appointments. Compare service mix, lead times and cancellation reasons before attributing differences to trainers. |
+| Private Training accounted for 984 bookings (39.36%) and 146 cancellations. | Review rebooking and waitlist records for this service before expanding coverage. |
+| Canceled appointments represented 332.5 of 2,121 booked hours. | Check which slots were refilled. Estimating unused labor requires attendance, shift and group-class records. |
+| Recorded payments totaled $734,600, including $33,110 linked to cancellations. | Reconcile deposits, refunds and credits before estimating earned revenue or financial loss. |
 
-This dashboard was built to answer key business questions:
+![Trainer rankings by cancellation count and cancellation rate with booking totals available on hover in Tableau](workforce/trainers.jpg)
 
-- Which trainers are carrying the highest workload?
-- Which trainers have the highest cancellation risk?
-- Which services generate the most demand and revenue?
-- Does higher trainer workload correlate with increased cancellations?
-- Which trainers maintain strong outcome quality under heavier workloads?
-- Which referral sources generate the highest repeat client value?
+## Try the filters
 
----
+Select **Service year → 2026**. The dashboard should show 1,336 bookings, 217 cancellations and a 16.24% cancellation rate across two quarters. Reset the year to **(All)**, then select **City → Austin** for 1,100 bookings and 161 cancellations. Hover over a trainer bar to check the denominator.
 
-## Tools Used
+The city, service year, service and hire-date controls apply across all ten worksheets. City follows the trainer's assigned location. San Antonio is in the site list but has no matching bookings. An empty selection has no defined cancellation rate.
 
-- SQL (SQLite)
-- Tableau
-- Excel
+## Data quality and method
 
----
+The source model links sessions to payments by session ID, sessions to trainers by trainer ID, and trainers to locations by location ID. Each booking matched one payment with the same client ID in this sample. The [analysis file](workforce/bookings.csv) keeps one row per booking and removes names and client identifiers.
 
-## SQL Analysis
+- **Cancellation rate** divides canceled bookings by selected bookings. The overall rate is 388 / 2,500 = 15.52%. A booking without a cancellation flag does not establish attendance.
+- **Booked hours** sum scheduled minutes across all bookings and divide by 60. The first quarter of 2024 is partial.
+- **Hire-date check** flags 69 service dates earlier than the assigned trainer's hire date. These are separate from T001's 69 cancellations. Excluding the flagged dates leaves 377 cancellations across 2,431 bookings (15.51%). The overall result barely changes, though individual assignments still need review.
 
-Before building the dashboard, SQL was used to explore operational performance, validate business hypotheses, and identify patterns across trainers, services, and client behavior.
+## Reproduce the results
 
-Analysis included:
+From the repository root, run the following with a recent SQLite command-line shell.
 
-- Trainer workload, revenue, cancellations, and satisfaction metrics
-- Location utilization and revenue efficiency
-- Peak booking day trends
-- Service type demand and performance
-- Client retention by referral source
-- Hypothesis testing on trainer workload and outcome quality
+```sh
+sqlite3 :memory: < workforce/validate.sql
+```
 
-All SQL queries and result screenshots are included in this repository.
+The script reads [bookings.csv](workforce/bookings.csv), returns the headline KPIs and grouped results, then compares all 360 filter combinations against [expected.csv](workforce/expected.csv). The final row should show 360 combinations, 113 empty selections and zero missing or unexpected results. These are data checks. The Tableau interface was spot-checked separately.
 
----
+| CSV field | Definition |
+|---|---|
+| city, trainer | Assigned city and synthetic trainer code |
+| service_date, service | Scheduled date in YYYY-MM-DD format and service category |
+| canceled, pre_hire | Binary flags, with 1 indicating cancellation or a service date before hire |
+| minutes, payment | Scheduled duration in minutes and recorded payment in USD |
 
-## Dashboard KPIs
-
-- **Total Revenue:** $734,600
-- **Total Sessions:** 2,500
-- **Cancellation Rate:** 15.5%
-- **Average Outcome Score:** 7.36
-
----
-
-## Dashboard Components
-
-### 1. Trainer Workload & Revenue Contribution
-Analyzes workload distribution across trainers to identify high-volume dependency and operational imbalance.
-
-### 2. Cancellation Rate by Trainer
-Highlights trainers with elevated cancellation rates to surface operational risk.
-
-### 3. Service Demand & Revenue Contribution
-Measures service demand concentration and identifies the strongest revenue-generating offerings.
-
-### 4. Trainer Workload vs Cancellation Risk
-A multi-variable scatter plot testing whether increased workload correlates with higher cancellation risk, layered with revenue contribution and outcome quality.
-
----
-
-## Key Insights
-
-- Sarah Mitchell handled the highest trainer workload, creating strong operational dependency.
-- Olivia Reed showed the highest cancellation rate, representing the largest trainer-level operational risk.
-- Private Training generated the highest service demand and strongest revenue concentration.
-- High-volume trainers did not consistently maintain the strongest outcome scores.
-- Workload imbalance appears to contribute to elevated cancellation risk across several trainers.
-- Referral-based clients demonstrated exceptionally high repeat engagement and lifetime value.
-
----
-
-## Business Recommendations
-
-- Rebalance trainer allocation to reduce over-reliance on top-performing trainers.
-- Investigate high-cancellation trainers for scheduling inefficiencies, client mismatches, or process gaps.
-- Expand Private Training capacity to support the highest-performing revenue stream.
-- Use top-performing trainers as internal benchmarks for coaching and process standardization.
-- Monitor workload-to-quality ratios regularly to improve long-term client retention and operational efficiency.
-
----
-
-## Live Dashboard
-
-View the live Tableau dashboard here:
-
-[Karma Dog Training Operations Efficiency Dashboard](https://public.tableau.com/app/profile/rebecca.scharf/viz/KarmaDogTrainingOperationsEfficiencyDashboard/KarmaDogTrainingOperationsEfficiencyDashboard?publish=yes)
-
----
-
-## Dashboard Preview
-
-![Dashboard Overview](dashboard_overview.jpg)
+Earlier exploratory materials in this repository document the original operations project. The dashboard and validation files linked above cover the current workforce planning analysis.

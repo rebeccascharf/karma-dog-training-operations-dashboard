@@ -1,0 +1,361 @@
+City,Service year,Service,Hire-date check,Bookings,Not canceled,Cancellations,Cancellation rate (%),Booked hours,Canceled hours,Payments ($),Payments on canceled ($),Pre-hire bookings
+All,All,All,All,2500,2112,388,15.52,2121.0,332.5,734600,33110,69
+All,All,All,Before hire,69,58,11,15.94,55.75,9.25,20185,785,69
+All,All,All,On or after hire,2431,2054,377,15.51,2065.25,323.25,714415,32325,0
+All,All,Behavior Modification,All,366,298,68,18.58,310.5,59.75,106495,3750,8
+All,All,Behavior Modification,Before hire,8,7,1,12.50,6.25,1.0,1500,0,8
+All,All,Behavior Modification,On or after hire,358,291,67,18.72,304.25,58.75,104995,3750,0
+All,All,Board & Train Evaluation,All,145,130,15,10.34,120.5,12.75,43700,1945,4
+All,All,Board & Train Evaluation,Before hire,4,4,0,0.00,3.25,0.0,1435,0,4
+All,All,Board & Train Evaluation,On or after hire,141,126,15,10.64,117.25,12.75,42265,1945,0
+All,All,Group Class,All,564,471,93,16.49,479.25,77.75,163145,8285,21
+All,All,Group Class,Before hire,21,18,3,14.29,16.25,2.0,7475,0,21
+All,All,Group Class,On or after hire,543,453,90,16.57,463.0,75.75,155670,8285,0
+All,All,Private Training,All,984,838,146,14.84,838.0,124.75,285020,11335,25
+All,All,Private Training,Before hire,25,18,7,28.00,20.25,6.25,5835,785,25
+All,All,Private Training,On or after hire,959,820,139,14.49,817.75,118.5,279185,10550,0
+All,All,Puppy Training,All,441,375,66,14.97,372.75,57.5,136240,7795,11
+All,All,Puppy Training,Before hire,11,11,0,0.00,9.75,0.0,3940,0,11
+All,All,Puppy Training,On or after hire,430,364,66,15.35,363.0,57.5,132300,7795,0
+All,2024,All,All,190,156,34,17.89,160.0,29.25,57100,3735,33
+All,2024,All,Before hire,33,26,7,21.21,27.5,6.0,9670,785,33
+All,2024,All,On or after hire,157,130,27,17.20,132.5,23.25,47430,2950,0
+All,2024,Behavior Modification,All,35,29,6,17.14,29.5,5.5,12650,700,4
+All,2024,Behavior Modification,Before hire,4,3,1,25.00,3.0,1.0,255,0,4
+All,2024,Behavior Modification,On or after hire,31,26,5,16.13,26.5,4.5,12395,700,0
+All,2024,Board & Train Evaluation,All,15,14,1,6.67,11.5,0.75,4710,0,3
+All,2024,Board & Train Evaluation,Before hire,3,3,0,0.00,2.75,0.0,1350,0,3
+All,2024,Board & Train Evaluation,On or after hire,12,11,1,8.33,8.75,0.75,3360,0,0
+All,2024,Group Class,All,40,34,6,15.00,35.5,5.0,10330,85,9
+All,2024,Group Class,Before hire,9,7,2,22.22,7.25,1.5,3020,0,9
+All,2024,Group Class,On or after hire,31,27,4,12.90,28.25,3.5,7310,85,0
+All,2024,Private Training,All,70,53,17,24.29,58.25,14.25,18195,1875,13
+All,2024,Private Training,Before hire,13,9,4,30.77,10.75,3.5,3800,785,13
+All,2024,Private Training,On or after hire,57,44,13,22.81,47.5,10.75,14395,1090,0
+All,2024,Puppy Training,All,30,26,4,13.33,25.25,3.75,11215,1075,4
+All,2024,Puppy Training,Before hire,4,4,0,0.00,3.75,0.0,1245,0,4
+All,2024,Puppy Training,On or after hire,26,22,4,15.38,21.5,3.75,9970,1075,0
+All,2025,All,All,974,837,137,14.07,823.0,118.0,285735,10110,36
+All,2025,All,Before hire,36,32,4,11.11,28.25,3.25,10515,0,36
+All,2025,All,On or after hire,938,805,133,14.18,794.75,114.75,275220,10110,0
+All,2025,Behavior Modification,All,140,115,25,17.86,117.75,21.25,37610,1090,4
+All,2025,Behavior Modification,Before hire,4,4,0,0.00,3.25,0.0,1245,0,4
+All,2025,Behavior Modification,On or after hire,136,111,25,18.38,114.5,21.25,36365,1090,0
+All,2025,Board & Train Evaluation,All,44,42,2,4.55,38.0,1.75,12775,0,1
+All,2025,Board & Train Evaluation,Before hire,1,1,0,0.00,0.5,0.0,85,0,1
+All,2025,Board & Train Evaluation,On or after hire,43,41,2,4.65,37.5,1.75,12690,0,0
+All,2025,Group Class,All,211,179,32,15.17,179.0,26.5,63865,3565,12
+All,2025,Group Class,Before hire,12,11,1,8.33,9.0,0.5,4455,0,12
+All,2025,Group Class,On or after hire,199,168,31,15.58,170.0,26.0,59410,3565,0
+All,2025,Private Training,All,393,340,53,13.49,333.75,47.5,112230,4280,12
+All,2025,Private Training,Before hire,12,9,3,25.00,9.5,2.75,2035,0,12
+All,2025,Private Training,On or after hire,381,331,50,13.12,324.25,44.75,110195,4280,0
+All,2025,Puppy Training,All,186,161,25,13.44,154.5,21.0,59255,1175,7
+All,2025,Puppy Training,Before hire,7,7,0,0.00,6.0,0.0,2695,0,7
+All,2025,Puppy Training,On or after hire,179,154,25,13.97,148.5,21.0,56560,1175,0
+All,2026,All,All,1336,1119,217,16.24,1138.0,185.25,391765,19265,0
+All,2026,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+All,2026,All,On or after hire,1336,1119,217,16.24,1138.0,185.25,391765,19265,0
+All,2026,Behavior Modification,All,191,154,37,19.37,163.25,33.0,56235,1960,0
+All,2026,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+All,2026,Behavior Modification,On or after hire,191,154,37,19.37,163.25,33.0,56235,1960,0
+All,2026,Board & Train Evaluation,All,86,74,12,13.95,71.0,10.25,26215,1945,0
+All,2026,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+All,2026,Board & Train Evaluation,On or after hire,86,74,12,13.95,71.0,10.25,26215,1945,0
+All,2026,Group Class,All,313,258,55,17.57,264.75,46.25,88950,4635,0
+All,2026,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+All,2026,Group Class,On or after hire,313,258,55,17.57,264.75,46.25,88950,4635,0
+All,2026,Private Training,All,521,445,76,14.59,446.0,63.0,154595,5180,0
+All,2026,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+All,2026,Private Training,On or after hire,521,445,76,14.59,446.0,63.0,154595,5180,0
+All,2026,Puppy Training,All,225,188,37,16.44,193.0,32.75,65770,5545,0
+All,2026,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+All,2026,Puppy Training,On or after hire,225,188,37,16.44,193.0,32.75,65770,5545,0
+Austin,All,All,All,1100,939,161,14.64,931.75,138.5,322585,15245,3
+Austin,All,All,Before hire,3,3,0,0.00,2.5,0.0,910,0,3
+Austin,All,All,On or after hire,1097,936,161,14.68,929.25,138.5,321675,15245,0
+Austin,All,Behavior Modification,All,162,125,37,22.84,137.75,32.5,46945,2335,0
+Austin,All,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,All,Behavior Modification,On or after hire,162,125,37,22.84,137.75,32.5,46945,2335,0
+Austin,All,Board & Train Evaluation,All,55,46,9,16.36,46.25,7.25,13810,545,0
+Austin,All,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,All,Board & Train Evaluation,On or after hire,55,46,9,16.36,46.25,7.25,13810,545,0
+Austin,All,Group Class,All,259,223,36,13.90,220.5,31.5,76555,5170,1
+Austin,All,Group Class,Before hire,1,1,0,0.00,1.0,0.0,450,0,1
+Austin,All,Group Class,On or after hire,258,222,36,13.95,219.5,31.5,76105,5170,0
+Austin,All,Private Training,All,423,370,53,12.53,359.0,44.5,121670,3630,2
+Austin,All,Private Training,Before hire,2,2,0,0.00,1.5,0.0,460,0,2
+Austin,All,Private Training,On or after hire,421,368,53,12.59,357.5,44.5,121210,3630,0
+Austin,All,Puppy Training,All,201,175,26,12.94,168.25,22.75,63605,3565,0
+Austin,All,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,All,Puppy Training,On or after hire,201,175,26,12.94,168.25,22.75,63605,3565,0
+Austin,2024,All,All,77,65,12,15.58,64.0,10.25,23635,1995,0
+Austin,2024,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2024,All,On or after hire,77,65,12,15.58,64.0,10.25,23635,1995,0
+Austin,2024,Behavior Modification,All,15,14,1,6.67,12.75,1.0,6620,0,0
+Austin,2024,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2024,Behavior Modification,On or after hire,15,14,1,6.67,12.75,1.0,6620,0,0
+Austin,2024,Board & Train Evaluation,All,5,4,1,20.00,3.5,0.75,1245,0,0
+Austin,2024,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2024,Board & Train Evaluation,On or after hire,5,4,1,20.00,3.5,0.75,1245,0,0
+Austin,2024,Group Class,All,13,12,1,7.69,12.0,1.0,3120,0,0
+Austin,2024,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2024,Group Class,On or after hire,13,12,1,7.69,12.0,1.0,3120,0,0
+Austin,2024,Private Training,All,30,24,6,20.00,24.5,4.75,7850,920,0
+Austin,2024,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2024,Private Training,On or after hire,30,24,6,20.00,24.5,4.75,7850,920,0
+Austin,2024,Puppy Training,All,14,11,3,21.43,11.25,2.75,4800,1075,0
+Austin,2024,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2024,Puppy Training,On or after hire,14,11,3,21.43,11.25,2.75,4800,1075,0
+Austin,2025,All,All,433,373,60,13.86,365.0,51.75,125935,4995,3
+Austin,2025,All,Before hire,3,3,0,0.00,2.5,0.0,910,0,3
+Austin,2025,All,On or after hire,430,370,60,13.95,362.5,51.75,125025,4995,0
+Austin,2025,Behavior Modification,All,60,44,16,26.67,49.75,13.5,16005,920,0
+Austin,2025,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2025,Behavior Modification,On or after hire,60,44,16,26.67,49.75,13.5,16005,920,0
+Austin,2025,Board & Train Evaluation,All,20,19,1,5.00,17.75,0.75,4985,0,0
+Austin,2025,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2025,Board & Train Evaluation,On or after hire,20,19,1,5.00,17.75,0.75,4985,0,0
+Austin,2025,Group Class,All,94,80,14,14.89,80.5,12.0,28390,2235,1
+Austin,2025,Group Class,Before hire,1,1,0,0.00,1.0,0.0,450,0,1
+Austin,2025,Group Class,On or after hire,93,79,14,15.05,79.5,12.0,27940,2235,0
+Austin,2025,Private Training,All,176,157,19,10.80,150.0,17.0,48925,1380,2
+Austin,2025,Private Training,Before hire,2,2,0,0.00,1.5,0.0,460,0,2
+Austin,2025,Private Training,On or after hire,174,155,19,10.92,148.5,17.0,48465,1380,0
+Austin,2025,Puppy Training,All,83,73,10,12.05,67.0,8.5,27630,460,0
+Austin,2025,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2025,Puppy Training,On or after hire,83,73,10,12.05,67.0,8.5,27630,460,0
+Austin,2026,All,All,590,501,89,15.08,502.75,76.5,173015,8255,0
+Austin,2026,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2026,All,On or after hire,590,501,89,15.08,502.75,76.5,173015,8255,0
+Austin,2026,Behavior Modification,All,87,67,20,22.99,75.25,18.0,24320,1415,0
+Austin,2026,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2026,Behavior Modification,On or after hire,87,67,20,22.99,75.25,18.0,24320,1415,0
+Austin,2026,Board & Train Evaluation,All,30,23,7,23.33,25.0,5.75,7580,545,0
+Austin,2026,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2026,Board & Train Evaluation,On or after hire,30,23,7,23.33,25.0,5.75,7580,545,0
+Austin,2026,Group Class,All,152,131,21,13.82,128.0,18.5,45045,2935,0
+Austin,2026,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2026,Group Class,On or after hire,152,131,21,13.82,128.0,18.5,45045,2935,0
+Austin,2026,Private Training,All,217,189,28,12.90,184.5,22.75,64895,1330,0
+Austin,2026,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2026,Private Training,On or after hire,217,189,28,12.90,184.5,22.75,64895,1330,0
+Austin,2026,Puppy Training,All,104,91,13,12.50,90.0,11.5,31175,2030,0
+Austin,2026,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Austin,2026,Puppy Training,On or after hire,104,91,13,12.50,90.0,11.5,31175,2030,0
+Dallas,All,All,All,642,535,107,16.67,544.0,90.25,188345,7465,40
+Dallas,All,All,Before hire,40,33,7,17.50,32.5,5.5,13295,700,40
+Dallas,All,All,On or after hire,602,502,100,16.61,511.5,84.75,175050,6765,0
+Dallas,All,Behavior Modification,All,89,70,19,21.35,73.75,16.5,23075,1330,4
+Dallas,All,Behavior Modification,Before hire,4,3,1,25.00,3.25,1.0,870,0,4
+Dallas,All,Behavior Modification,On or after hire,85,67,18,21.18,70.5,15.5,22205,1330,0
+Dallas,All,Board & Train Evaluation,All,44,42,2,4.55,35.5,1.75,15220,700,4
+Dallas,All,Board & Train Evaluation,Before hire,4,4,0,0.00,3.25,0.0,1435,0,4
+Dallas,All,Board & Train Evaluation,On or after hire,40,38,2,5.00,32.25,1.75,13785,700,0
+Dallas,All,Group Class,All,156,126,30,19.23,134.75,24.75,46470,1990,14
+Dallas,All,Group Class,Before hire,14,11,3,21.43,11.0,2.0,5245,0,14
+Dallas,All,Group Class,On or after hire,142,115,27,19.01,123.75,22.75,41225,1990,0
+Dallas,All,Private Training,All,251,210,41,16.33,213.5,35.0,74240,2115,15
+Dallas,All,Private Training,Before hire,15,12,3,20.00,12.25,2.5,4585,700,15
+Dallas,All,Private Training,On or after hire,236,198,38,16.10,201.25,32.5,69655,1415,0
+Dallas,All,Puppy Training,All,102,87,15,14.71,86.5,12.25,29340,1330,3
+Dallas,All,Puppy Training,Before hire,3,3,0,0.00,2.75,0.0,1160,0,3
+Dallas,All,Puppy Training,On or after hire,99,84,15,15.15,83.75,12.25,28180,1330,0
+Dallas,2024,All,All,51,40,11,21.57,42.25,9.5,15870,1485,28
+Dallas,2024,All,Before hire,28,23,5,17.86,23.25,4.0,8965,700,28
+Dallas,2024,All,On or after hire,23,17,6,26.09,19.0,5.5,6905,785,0
+Dallas,2024,Behavior Modification,All,8,4,4,50.00,6.25,3.5,1655,700,3
+Dallas,2024,Behavior Modification,Before hire,3,2,1,33.33,2.25,1.0,170,0,3
+Dallas,2024,Behavior Modification,On or after hire,5,2,3,60.00,4.0,2.5,1485,700,0
+Dallas,2024,Board & Train Evaluation,All,6,6,0,0.00,4.5,0.0,2220,0,3
+Dallas,2024,Board & Train Evaluation,Before hire,3,3,0,0.00,2.75,0.0,1350,0,3
+Dallas,2024,Board & Train Evaluation,On or after hire,3,3,0,0.00,1.75,0.0,870,0,0
+Dallas,2024,Group Class,All,16,12,4,25.00,13.75,3.5,5165,85,9
+Dallas,2024,Group Class,Before hire,9,7,2,22.22,7.25,1.5,3020,0,9
+Dallas,2024,Group Class,On or after hire,7,5,2,28.57,6.5,2.0,2145,85,0
+Dallas,2024,Private Training,All,16,13,3,18.75,13.25,2.5,4270,700,10
+Dallas,2024,Private Training,Before hire,10,8,2,20.00,8.25,1.5,3265,700,10
+Dallas,2024,Private Training,On or after hire,6,5,1,16.67,5.0,1.0,1005,0,0
+Dallas,2024,Puppy Training,All,5,5,0,0.00,4.5,0.0,2560,0,3
+Dallas,2024,Puppy Training,Before hire,3,3,0,0.00,2.75,0.0,1160,0,3
+Dallas,2024,Puppy Training,On or after hire,2,2,0,0.00,1.75,0.0,1400,0,0
+Dallas,2025,All,All,243,209,34,13.99,204.0,29.0,69955,1500,12
+Dallas,2025,All,Before hire,12,10,2,16.67,9.25,1.5,4330,0,12
+Dallas,2025,All,On or after hire,231,199,32,13.85,194.75,27.5,65625,1500,0
+Dallas,2025,Behavior Modification,All,36,30,6,16.67,28.75,5.0,9170,170,1
+Dallas,2025,Behavior Modification,Before hire,1,1,0,0.00,1.0,0.0,700,0,1
+Dallas,2025,Behavior Modification,On or after hire,35,29,6,17.14,27.75,5.0,8470,170,0
+Dallas,2025,Board & Train Evaluation,All,8,8,0,0.00,6.75,0.0,3180,0,1
+Dallas,2025,Board & Train Evaluation,Before hire,1,1,0,0.00,0.5,0.0,85,0,1
+Dallas,2025,Board & Train Evaluation,On or after hire,7,7,0,0.00,6.25,0.0,3095,0,0
+Dallas,2025,Group Class,All,59,52,7,11.86,51.5,6.25,18200,375,5
+Dallas,2025,Group Class,Before hire,5,4,1,20.00,3.75,0.5,2225,0,5
+Dallas,2025,Group Class,On or after hire,54,48,6,11.11,47.75,5.75,15975,375,0
+Dallas,2025,Private Training,All,100,83,17,17.00,83.25,15.25,29270,870,5
+Dallas,2025,Private Training,Before hire,5,4,1,20.00,4.0,1.0,1320,0,5
+Dallas,2025,Private Training,On or after hire,95,79,16,16.84,79.25,14.25,27950,870,0
+Dallas,2025,Puppy Training,All,40,36,4,10.00,33.75,2.5,10135,85,0
+Dallas,2025,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Dallas,2025,Puppy Training,On or after hire,40,36,4,10.00,33.75,2.5,10135,85,0
+Dallas,2026,All,All,348,286,62,17.82,297.75,51.75,102520,4480,0
+Dallas,2026,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+Dallas,2026,All,On or after hire,348,286,62,17.82,297.75,51.75,102520,4480,0
+Dallas,2026,Behavior Modification,All,45,36,9,20.00,38.75,8.0,12250,460,0
+Dallas,2026,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+Dallas,2026,Behavior Modification,On or after hire,45,36,9,20.00,38.75,8.0,12250,460,0
+Dallas,2026,Board & Train Evaluation,All,30,28,2,6.67,24.25,1.75,9820,700,0
+Dallas,2026,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Dallas,2026,Board & Train Evaluation,On or after hire,30,28,2,6.67,24.25,1.75,9820,700,0
+Dallas,2026,Group Class,All,81,62,19,23.46,69.5,15.0,23105,1530,0
+Dallas,2026,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+Dallas,2026,Group Class,On or after hire,81,62,19,23.46,69.5,15.0,23105,1530,0
+Dallas,2026,Private Training,All,135,114,21,15.56,117.0,17.25,40700,545,0
+Dallas,2026,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Dallas,2026,Private Training,On or after hire,135,114,21,15.56,117.0,17.25,40700,545,0
+Dallas,2026,Puppy Training,All,57,46,11,19.30,48.25,9.75,16645,1245,0
+Dallas,2026,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Dallas,2026,Puppy Training,On or after hire,57,46,11,19.30,48.25,9.75,16645,1245,0
+Houston,All,All,All,758,638,120,15.83,645.25,103.75,223670,10400,26
+Houston,All,All,Before hire,26,22,4,15.38,20.75,3.75,5980,85,26
+Houston,All,All,On or after hire,732,616,116,15.85,624.5,100.0,217690,10315,0
+Houston,All,Behavior Modification,All,115,103,12,10.43,99.0,10.75,36475,85,4
+Houston,All,Behavior Modification,Before hire,4,4,0,0.00,3.0,0.0,630,0,4
+Houston,All,Behavior Modification,On or after hire,111,99,12,10.81,96.0,10.75,35845,85,0
+Houston,All,Board & Train Evaluation,All,46,42,4,8.70,38.75,3.75,14670,700,0
+Houston,All,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,All,Board & Train Evaluation,On or after hire,46,42,4,8.70,38.75,3.75,14670,700,0
+Houston,All,Group Class,All,149,122,27,18.12,124.0,21.5,40120,1125,6
+Houston,All,Group Class,Before hire,6,6,0,0.00,4.25,0.0,1780,0,6
+Houston,All,Group Class,On or after hire,143,116,27,18.88,119.75,21.5,38340,1125,0
+Houston,All,Private Training,All,310,258,52,16.77,265.5,45.25,89110,5590,8
+Houston,All,Private Training,Before hire,8,4,4,50.00,6.5,3.75,790,85,8
+Houston,All,Private Training,On or after hire,302,254,48,15.89,259.0,41.5,88320,5505,0
+Houston,All,Puppy Training,All,138,113,25,18.12,118.0,22.5,43295,2900,8
+Houston,All,Puppy Training,Before hire,8,8,0,0.00,7.0,0.0,2780,0,8
+Houston,All,Puppy Training,On or after hire,130,105,25,19.23,111.0,22.5,40515,2900,0
+Houston,2024,All,All,62,51,11,17.74,53.75,9.5,17595,255,5
+Houston,2024,All,Before hire,5,3,2,40.00,4.25,2.0,705,85,5
+Houston,2024,All,On or after hire,57,48,9,15.79,49.5,7.5,16890,170,0
+Houston,2024,Behavior Modification,All,12,11,1,8.33,10.5,1.0,4375,0,1
+Houston,2024,Behavior Modification,Before hire,1,1,0,0.00,0.75,0.0,85,0,1
+Houston,2024,Behavior Modification,On or after hire,11,10,1,9.09,9.75,1.0,4290,0,0
+Houston,2024,Board & Train Evaluation,All,4,4,0,0.00,3.5,0.0,1245,0,0
+Houston,2024,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2024,Board & Train Evaluation,On or after hire,4,4,0,0.00,3.5,0.0,1245,0,0
+Houston,2024,Group Class,All,11,10,1,9.09,9.75,0.5,2045,0,0
+Houston,2024,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2024,Group Class,On or after hire,11,10,1,9.09,9.75,0.5,2045,0,0
+Houston,2024,Private Training,All,24,16,8,33.33,20.5,7.0,6075,255,3
+Houston,2024,Private Training,Before hire,3,1,2,66.67,2.5,2.0,535,85,3
+Houston,2024,Private Training,On or after hire,21,15,6,28.57,18.0,5.0,5540,170,0
+Houston,2024,Puppy Training,All,11,10,1,9.09,9.5,1.0,3855,0,1
+Houston,2024,Puppy Training,Before hire,1,1,0,0.00,1.0,0.0,85,0,1
+Houston,2024,Puppy Training,On or after hire,10,9,1,10.00,8.5,1.0,3770,0,0
+Houston,2025,All,All,298,255,43,14.43,254.0,37.25,89845,3615,21
+Houston,2025,All,Before hire,21,19,2,9.52,16.5,1.75,5275,0,21
+Houston,2025,All,On or after hire,277,236,41,14.80,237.5,35.5,84570,3615,0
+Houston,2025,Behavior Modification,All,44,41,3,6.82,39.25,2.75,12435,0,3
+Houston,2025,Behavior Modification,Before hire,3,3,0,0.00,2.25,0.0,545,0,3
+Houston,2025,Behavior Modification,On or after hire,41,38,3,7.32,37.0,2.75,11890,0,0
+Houston,2025,Board & Train Evaluation,All,16,15,1,6.25,13.5,1.0,4610,0,0
+Houston,2025,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2025,Board & Train Evaluation,On or after hire,16,15,1,6.25,13.5,1.0,4610,0,0
+Houston,2025,Group Class,All,58,47,11,18.97,47.0,8.25,17275,955,6
+Houston,2025,Group Class,Before hire,6,6,0,0.00,4.25,0.0,1780,0,6
+Houston,2025,Group Class,On or after hire,52,41,11,21.15,42.75,8.25,15495,955,0
+Houston,2025,Private Training,All,117,100,17,14.53,100.5,15.25,34035,2030,5
+Houston,2025,Private Training,Before hire,5,3,2,40.00,4.0,1.75,255,0,5
+Houston,2025,Private Training,On or after hire,112,97,15,13.39,96.5,13.5,33780,2030,0
+Houston,2025,Puppy Training,All,63,52,11,17.46,53.75,10.0,21490,630,7
+Houston,2025,Puppy Training,Before hire,7,7,0,0.00,6.0,0.0,2695,0,7
+Houston,2025,Puppy Training,On or after hire,56,45,11,19.64,47.75,10.0,18795,630,0
+Houston,2026,All,All,398,332,66,16.58,337.5,57.0,116230,6530,0
+Houston,2026,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2026,All,On or after hire,398,332,66,16.58,337.5,57.0,116230,6530,0
+Houston,2026,Behavior Modification,All,59,51,8,13.56,49.25,7.0,19665,85,0
+Houston,2026,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2026,Behavior Modification,On or after hire,59,51,8,13.56,49.25,7.0,19665,85,0
+Houston,2026,Board & Train Evaluation,All,26,23,3,11.54,21.75,2.75,8815,700,0
+Houston,2026,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2026,Board & Train Evaluation,On or after hire,26,23,3,11.54,21.75,2.75,8815,700,0
+Houston,2026,Group Class,All,80,65,15,18.75,67.25,12.75,20800,170,0
+Houston,2026,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2026,Group Class,On or after hire,80,65,15,18.75,67.25,12.75,20800,170,0
+Houston,2026,Private Training,All,169,142,27,15.98,144.5,23.0,49000,3305,0
+Houston,2026,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2026,Private Training,On or after hire,169,142,27,15.98,144.5,23.0,49000,3305,0
+Houston,2026,Puppy Training,All,64,51,13,20.31,54.75,11.5,17950,2270,0
+Houston,2026,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+Houston,2026,Puppy Training,On or after hire,64,51,13,20.31,54.75,11.5,17950,2270,0
+San Antonio,All,All,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,All,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Behavior Modification,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Behavior Modification,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Board & Train Evaluation,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Board & Train Evaluation,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Group Class,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Group Class,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Private Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Private Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Puppy Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,All,Puppy Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,All,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,All,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Behavior Modification,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Behavior Modification,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Board & Train Evaluation,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Board & Train Evaluation,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Group Class,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Group Class,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Private Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Private Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Puppy Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2024,Puppy Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,All,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,All,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Behavior Modification,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Behavior Modification,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Board & Train Evaluation,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Board & Train Evaluation,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Group Class,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Group Class,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Private Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Private Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Puppy Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2025,Puppy Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,All,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,All,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,All,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Behavior Modification,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Behavior Modification,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Behavior Modification,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Board & Train Evaluation,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Board & Train Evaluation,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Board & Train Evaluation,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Group Class,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Group Class,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Group Class,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Private Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Private Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Private Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Puppy Training,All,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Puppy Training,Before hire,0,0,0,,0.0,0.0,0,0,0
+San Antonio,2026,Puppy Training,On or after hire,0,0,0,,0.0,0.0,0,0,0
