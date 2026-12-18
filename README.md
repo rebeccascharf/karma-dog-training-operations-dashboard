@@ -50,4 +50,11 @@ The script reads [bookings.csv](workforce/bookings.csv), returns the headline KP
 | canceled, pre_hire | Binary flags, with 1 indicating cancellation or a service date before hire |
 | minutes, payment | Scheduled duration in minutes and recorded payment in USD |
 
-## Project history\n\nThe [original operations analysis](archive/operations-efficiency/) contains the earlier workbook, SQL queries and screenshots. Use the [workforce planning files](workforce/) above to reproduce the current dashboard.
+## Project history
+
+The [original operations analysis](archive/operations-efficiency/) and the workforce dashboard use the same 2,500 synthetic bookings. The current dashboard focuses on scheduling and cancellations. The earlier work also examines trainer workload, service payments and outcome scores.
+
+- [Original workbook](archive/operations-efficiency/Karma%20Dog%20Training%20Operations%20Efficiency%20Dashboard.twbx) · [Dashboard preview](archive/operations-efficiency/dashboard_overview.jpg)
+- [Exploratory SQL](archive/operations-efficiency/operations_analysis_queries.sql) · [Query results](archive/operations-efficiency/sql-screenshots/)
+
+The referral analysis uses a separate client table. The earlier workbook averages scores across all bookings, while some SQL queries exclude cancellations. Use the [current validation script](workforce/validate.sql) for the published workforce metrics.
