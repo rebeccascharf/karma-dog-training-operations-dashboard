@@ -50,4 +50,4 @@ The script reads [bookings.csv](workforce/bookings.csv), returns the headline KP
 | canceled, pre_hire | Binary flags, with 1 indicating cancellation or a service date before hire |
 | minutes, payment | Scheduled duration in minutes and recorded payment in USD |
 
-Earlier exploratory materials in this repository document the original operations project. The dashboard and validation files linked above cover the current workforce planning analysis.
+## Project history\n\nThe [original operations analysis](archive/operations-efficiency/) contains the earlier workbook, SQL queries and screenshots. Use the [workforce planning files](workforce/) above to reproduce the current dashboard.
